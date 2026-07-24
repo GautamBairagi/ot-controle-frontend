@@ -85,7 +85,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
           <h1 className="text-4xl font-black text-gray-900 tracking-tighter">
             OT<span className="text-blue-600 font-light mx-1">|</span>Control
           </h1>
-          <p className="text-blue-600 mt-2 text-sm font-semibold tracking-wide uppercase">Gestiona tus Órdenes de Trabajooooooooooooooooooooooooooooooooooooooooooooooooo</p>
+          <p className="text-blue-600 mt-2 text-sm font-semibold tracking-wide uppercase">Gestiona tus Órdenes de Trabajo</p>
         </div>
 
         <div className="p-8">
