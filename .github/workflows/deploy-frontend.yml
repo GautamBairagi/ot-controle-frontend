@@ -28,7 +28,7 @@ jobs:
 
           cd /var/www/ot-controle-frontend
 
-          git pull origin main
+          git pull origin master
 
           npm install
 
